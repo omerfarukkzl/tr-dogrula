@@ -1,0 +1,69 @@
+{
+  "name": "tr-dogrula",
+  "version": "0.1.0",
+  "description": "Zero-dependency validators for Turkish data: TCKN, VKN, IBAN, phone, plate, postal code. Typed results with reasons, formatters and test-data generators.",
+  "main": "./dist/index.cjs",
+  "scripts": {
+    "build": "tsup",
+    "test": "vitest run",
+    "coverage": "vitest run --coverage",
+    "typecheck": "tsc",
+    "prepublishOnly": "npm run typecheck && npm test && npm run build",
+    "smoke": "node scripts/smoke.cjs"
+  },
+  "keywords": [
+    "turkey",
+    "turkiye",
+    "turkish",
+    "tckn",
+    "tc-kimlik",
+    "vkn",
+    "vergi",
+    "iban",
+    "validation",
+    "validator",
+    "phone",
+    "plate",
+    "plaka",
+    "posta-kodu",
+    "zod"
+  ],
+  "author": "Ömer Faruk Kızıl",
+  "license": "MIT",
+  "type": "module",
+  "devDependencies": {
+    "@vitest/coverage-v8": "^5.1.2",
+    "tsup": "^9.0.0",
+    "typescript": "^5.9.3",
+    "vitest": "^5.1.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/omerfarukkzl/tr-dogrula.git"
+  },
+  "homepage": "https://github.com/omerfarukkzl/tr-dogrula#readme",
+  "bugs": {
+    "url": "https://github.com/omerfarukkzl/tr-dogrula/issues"
+  },
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      },
+      "require": {
+        "types": "./dist/index.d.cts",
+        "default": "./dist/index.cjs"
+      }
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "sideEffects": false,
+  "engines": {
+    "node": ">=18"
+  }
+}

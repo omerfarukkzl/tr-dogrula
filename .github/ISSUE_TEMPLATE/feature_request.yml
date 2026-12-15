@@ -1,0 +1,11 @@
+name: Feature request
+description: Suggest a new validator or option
+labels: [enhancement]
+body:
+  - type: textarea
+    id: what
+    attributes: { label: What should be validated?, description: Include the official rule or a link to it. }
+    validations: { required: true }
+  - type: textarea
+    id: why
+    attributes: { label: Where would you use it? }

@@ -1,0 +1,25 @@
+name: Bug report
+description: A validator accepts or rejects a value incorrectly
+labels: [bug]
+body:
+  - type: input
+    id: fn
+    attributes: { label: Function, placeholder: validatePhone }
+    validations: { required: true }
+  - type: input
+    id: input
+    attributes:
+      label: Input
+      description: Do NOT paste a real person's ID, tax number or IBAN. Use a generated or public test value.
+    validations: { required: true }
+  - type: input
+    id: expected
+    attributes: { label: Expected result }
+    validations: { required: true }
+  - type: input
+    id: actual
+    attributes: { label: Actual result }
+    validations: { required: true }
+  - type: input
+    id: source
+    attributes: { label: Source for the rule (optional), description: Regulation, standard or official page }
